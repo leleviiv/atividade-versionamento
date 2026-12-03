@@ -2,7 +2,7 @@
 
 let precoUnitario = 35;
 
-let quantidadeComprada = 4;
+let quantidadeComprada = 5;
 
 let resultado = precoUnitario * quantidadeComprada;
 
